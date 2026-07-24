@@ -1,0 +1,14 @@
+C:\Users\Manuel\Documents\ejercicio-01-luhn\bin\Debug\net10.0\ejercicio-01-luhn.exe
+C:\Users\Manuel\Documents\ejercicio-01-luhn\bin\Debug\net10.0\ejercicio-01-luhn.deps.json
+C:\Users\Manuel\Documents\ejercicio-01-luhn\bin\Debug\net10.0\ejercicio-01-luhn.runtimeconfig.json
+C:\Users\Manuel\Documents\ejercicio-01-luhn\bin\Debug\net10.0\ejercicio-01-luhn.dll
+C:\Users\Manuel\Documents\ejercicio-01-luhn\bin\Debug\net10.0\ejercicio-01-luhn.pdb
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.AssemblyInfoInputs.cache
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.AssemblyInfo.cs
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.csproj.CoreCompileInputs.cache
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.dll
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\refint\ejercicio-01-luhn.dll
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.pdb
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ejercicio-01-luhn.genruntimeconfig.cache
+C:\Users\Manuel\Documents\ejercicio-01-luhn\obj\Debug\net10.0\ref\ejercicio-01-luhn.dll

@@ -1,0 +1,22 @@
+C:\Users\Manuel\Documents\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Manuel\Documents\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.AssemblyInfoInputs.cache
+C:\Users\Manuel\Documents\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.AssemblyInfo.cs
+C:\Users\Manuel\Documents\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.csproj.CoreCompileInputs.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.AssemblyInfoInputs.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.AssemblyInfo.cs
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\rua-manuel\obj\Debug\net8.0\rua-manuel.csproj.CoreCompileInputs.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.AssemblyInfoInputs.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.AssemblyInfo.cs
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.csproj.CoreCompileInputs.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\bin\Debug\net8.0\rua-manuel.exe
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\bin\Debug\net8.0\rua-manuel.deps.json
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\bin\Debug\net8.0\rua-manuel.runtimeconfig.json
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\bin\Debug\net8.0\rua-manuel.dll
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\bin\Debug\net8.0\rua-manuel.pdb
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.dll
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\refint\rua-manuel.dll
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.pdb
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\rua-manuel.genruntimeconfig.cache
+C:\Users\ronaldo herrera maci\Downloads\ejercicio-02-POO\ejercicio-02-POO\ruaManuel\obj\Debug\net8.0\ref\rua-manuel.dll
